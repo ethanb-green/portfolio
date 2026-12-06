@@ -2,7 +2,7 @@
   'use strict';
   const projects = window.PORTFOLIO_PROJECTS || [];
   const escapeHTML = value => String(value ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-  const projectURL = project => `project.html?id=${encodeURIComponent(project.id)}`;
+  const projectURL = project => project.page || `project.html?id=${encodeURIComponent(project.id)}`;
   const tags = values => values.map(v => `<span class="project-tag">${escapeHTML(v)}</span>`).join('');
   const imageMarkup = (p, isHero = false) => `<img src="${escapeHTML(p.image)}" alt="${escapeHTML(p.imageAlt || p.title)}" ${isHero ? '' : 'loading="lazy"'} />`;
   const grid = document.getElementById('projects-grid');
@@ -38,6 +38,8 @@
     if (!p) {
       document.title = 'Project not found — Ethan Bikhazi-Green';
       projectContainer.innerHTML = '<div class="missing"><div class="eyebrow eyebrow-dark">PROJECT NOT FOUND</div><h1>Nothing here <em>yet.</em></h1><p>That project may have moved or has not been added.</p><a class="button button-primary" href="index.html#work">Back to projects →</a></div>';
+    } else if (p.page) {
+      location.replace(p.page);
     } else {
       document.title = `${p.title} — Ethan Bikhazi-Green`;
       const idx = projects.findIndex(item => item.id === p.id);

@@ -137,3 +137,27 @@
 .nav-links>a[href$=".pdf"]{font-weight:700}
 @media(max-width:960px){.hero{gap:36px;padding:58px 0 66px}.hero h1{font-size:clamp(40px,5.2vw,65px)}}
 @media(max-width:670px){.hero{padding:40px 0 56px}.hero h1{font-size:clamp(35px,8.7vw,54px);letter-spacing:-.07em;margin:19px 0 23px}.hero-description{font-size:15px;line-height:1.7}.hero-location{font-size:14px}.hero-status{margin-top:20px}.work-section{padding-top:58px}}
+
+/* Long-form project studies */
+.study .case-heading p {max-width:790px}
+.study-section {border-top:1px solid var(--line);padding:clamp(28px,4vw,56px) 0;}
+.study-section h2 {font-size:clamp(26px,4vw,46px);letter-spacing:-.045em;margin:0 0 .45em}
+.study-section h3 {margin:2rem 0 1rem}
+.study-section p {max-width:79ch;line-height:1.65}
+.study-gallery {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(245px,100%),1fr));gap:24px;margin:24px 0}
+.study-gallery figure,.study-video {margin:0;min-width:0}
+.study-gallery img {display:block;width:100%;height:clamp(195px,21vw,285px);object-fit:contain;background:#eeeFEA;border-radius:5px}
+.study-gallery:has(figure:only-child) img {height:clamp(280px,35vw,440px)}
+.study figcaption {font-size:.87rem;color:var(--muted);line-height:1.5;margin:8px 0}
+.study-video {margin:18px 0 26px}
+.study-video video {width:100%;max-height:min(64vh,600px);background:var(--navy);display:block;border-radius:6px}
+.study details {margin:22px 0 4px;border:1px solid var(--line);padding:16px;border-radius:5px;background:#fff}
+.study summary {font-weight:650;cursor:pointer}
+.study-table {margin:20px 0;overflow:auto}
+.study-table table {border-collapse:collapse;font-size:.9rem;line-height:1.5;width:100%}
+.study-table th,.study-table td {padding:12px 14px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+.study-table th {background:var(--navy);color:white}
+.study-table tr:nth-child(even) {background:#f0f1ec}
+.study-table table:has(th:nth-child(6)) {min-width:840px}
+.study .document-link {justify-content:space-between}
+.hero-work-grid a[href="headboard-alarm.html"] img,.project-card img[src$="cad-01.webp"] {object-fit:contain;background:#fff}

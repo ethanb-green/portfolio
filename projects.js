@@ -1,8 +1,48 @@
 /* Portfolio projects — ordered by visual and engineering evidence. */
 window.PORTFOLIO_PROJECTS = [
   {
+    "id": "wearable-obstacle-alert",
+    "page": "wearable-obstacle-alert.html",
+    "title": "Wearable Obstacle Alert for Stroke Survivors",
+    "summary": "Our five-person mechanical engineering team designed a one-handed waist clip to sense obstacles on a stroke survivor’s neglected side and cue them to look with a brief wrist vibration.",
+    "image": "assets/media/wearable/matrix-demo.jpg",
+    "imageAlt": "Wired sensor and live distance grid during a bench test",
+    "descriptor": "Assistive technology · Embedded sensing",
+    "imageLabel": "PROTOTYPE TEST",
+    "year": "2026",
+    "categories": [
+      "Mechanical",
+      "Systems",
+      "Robotics"
+    ],
+    "video": {
+      "src": "assets/media/wearable/matrix-demo.mp4"
+    },
+    "number": "01"
+  },
+  {
+    "id": "headboard-alarm",
+    "page": "headboard-alarm.html",
+    "title": "Headboard Alarm Robot",
+    "summary": "I designed an alarm clock that rolls along a headboard, gets louder when you ignore it, and uses water as a last resort. Press its mouth to turn it off.",
+    "image": "assets/media/alarm/cad-01.webp",
+    "imageAlt": "Assembled alarm robot resting on its headboard track",
+    "descriptor": "Robotics · Mechanical design",
+    "imageLabel": "SOLIDWORKS ASSEMBLY",
+    "year": "2026",
+    "categories": [
+      "Mechanical",
+      "Systems",
+      "Robotics"
+    ],
+    "video": {
+      "src": "assets/media/alarm/motion-01.mp4"
+    },
+    "number": "02"
+  },
+  {
     "id": "frisbee-launcher",
-    "number": "01",
+    "number": "03",
     "title": "Motorized Frisbee Launcher",
     "descriptor": "Electromechanical design · Iterative prototyping",
     "year": "2026",
@@ -118,7 +158,7 @@ window.PORTFOLIO_PROJECTS = [
   },
   {
     "id": "rocket-project",
-    "number": "02",
+    "number": "04",
     "title": "Rocket Controls & Airframe Design",
     "descriptor": "Flight dynamics · Simulation · Fabrication",
     "year": "2024–2025",
@@ -199,7 +239,7 @@ window.PORTFOLIO_PROJECTS = [
   },
   {
     "id": "air-motor",
-    "number": "03",
+    "number": "05",
     "title": "Precision-Machined Air Motor",
     "descriptor": "Manufacturing · Machining · Assembly",
     "year": "2025",
@@ -277,13 +317,14 @@ window.PORTFOLIO_PROJECTS = [
   },
   {
     "id": "atom-iq",
-    "number": "04",
+    "number": "06",
     "title": "ATOM-IQ Modular Lab Infrastructure",
     "descriptor": "Structural CAD · Research infrastructure",
     "year": "2026",
     "categories": [
       "Mechanical",
-      "Systems"
+      "Systems",
+      "Robotics"
     ],
     "featured": false,
     "image": "assets/media/atom-iq-overhead-assembly.webp",
@@ -424,7 +465,7 @@ window.PORTFOLIO_PROJECTS = [
     ],
     "sourceNote": "Results are from SolidWorks simulations and are conditional on the modeled load, restraints, and material—not physical failure tests.",
     "nextSteps": "Add a hand-calculated bending-stress sanity check and clarify nominal applied load in a visual.",
-    "number": "05"
+    "number": "07"
   },
   {
     "id": "jumper-robot",
@@ -433,7 +474,8 @@ window.PORTFOLIO_PROJECTS = [
     "year": "2026",
     "categories": [
       "Mechanical",
-      "Systems"
+      "Systems",
+      "Robotics"
     ],
     "featured": false,
     "image": "assets/media/jumper-device-cover.webp",
@@ -504,7 +546,7 @@ window.PORTFOLIO_PROJECTS = [
     "documents": [],
     "sourceNote": "The demonstration video is provided; the reported 17-inch result and breakable-stick trigger are from the earlier project description.",
     "nextSteps": "Add a release-mechanism CAD view, energy calculation, or close-up photo if available.",
-    "number": "06"
+    "number": "08"
   },
   {
     "id": "bed-frame-fea",
@@ -590,11 +632,11 @@ window.PORTFOLIO_PROJECTS = [
     ],
     "sourceNote": "The report uses a quarter-model and a 300 lb full-frame design load. The 25% reduction and stress figures come from Fusion 360 simulation.",
     "nextSteps": "Add a succinct material-mass comparison table and an analytical check for a critical beam.",
-    "number": "07"
+    "number": "09"
   },
   {
     "id": "dog-feeder",
-    "number": "08",
+    "number": "10",
     "title": "Automatic Dog Feeder",
     "descriptor": "Mechatronics · Embedded controls",
     "year": "2024",
@@ -652,7 +694,7 @@ window.PORTFOLIO_PROJECTS = [
   },
   {
     "id": "business-automation",
-    "number": "09",
+    "number": "11",
     "title": "Enterprise AI & Workflow Automation",
     "descriptor": "Systems integration · Software automation",
     "year": "2026",

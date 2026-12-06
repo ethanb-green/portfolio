@@ -1,16 +1,16 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="description" content="Engineering portfolio of Ethan Bikhazi-Green. Mechanical design, systems integration, controls, prototyping, and automation." />
-  <meta name="theme-color" content="#f7f7f2" />
-  <meta property="og:type" content="website" />
-  <meta property="og:title" content="Ethan Bikhazi-Green | Mechanical & Systems Engineering" />
-  <meta property="og:description" content="Hands-on mechanical design, systems integration, prototyping and FEA projects. Explore real project footage, CAD and technical case studies." />
-  <meta property="og:image" content="https://ethanb-green.github.io/portfolio/assets/media/frisbee-final-build.webp" />
-  <title>Ethan Bikhazi-Green — Mechanical & Systems Engineering Portfolio</title>
-  <link rel="stylesheet" href="styles.css" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="UCSB mechanical engineering student pursuing robotics, controls, and physical AI. Explore sensor experiments, robot mechanisms, and hands-on engineering projects.">
+  <meta name="theme-color" content="#f7f7f2">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Ethan Bikhazi-Green | Robotics, Controls &amp; Physical AI">
+  <meta property="og:description" content="UCSB mechanical engineering student pursuing robotics, controls, and physical AI. Explore sensor experiments, robot mechanisms, and hands-on engineering projects.">
+  <meta property="og:image" content="https://ethanb-green.github.io/portfolio/assets/media/wearable/matrix-demo.jpg">
+  <title>Ethan Bikhazi-Green | Robotics, Controls &amp; Physical AI</title>
+  <link rel="stylesheet" href="styles.css">
   <script src="projects.js" defer></script>
   <script src="app.js" defer></script>
 </head>
@@ -29,51 +29,51 @@
     <section class="hero shell" aria-labelledby="hero-title">
       <div class="hero-copy">
         <div class="eyebrow"><span class="eyebrow-line"></span> MECHANICAL ENGINEERING <span class="eyebrow-dot">/</span> UC SANTA BARBARA</div>
-        <h1 id="hero-title">Ethan<br/><span class="hero-name">Bikhazi-Green.</span></h1>
-        <p class="hero-description">I'm a Mechanical Engineering student at UC Santa Barbara, graduating in June 2027. My experience includes CAD and mechanical design, CNC machining, FEA, controls, electronics, and physical prototyping.</p>
-        <p class="hero-location">I'm looking for full-time mechanical or hardware engineering roles, ideally in San Diego or elsewhere in Southern California.</p>
+        <h1 id="hero-title">Ethan<br><span class="hero-name">Bikhazi-Green.</span></h1>
+        <p class="hero-description">I’m a mechanical engineering student at UC Santa Barbara. I want to build robots that can sense what’s around them and move reliably. My favorite part is working out what the mechanism, sensors, and control code each need to do, then testing them together.</p>
+        <p class="hero-location">I’m looking for full-time robotics and controls roles starting summer 2027, especially on physical AI teams building and testing hardware in Southern California.</p>
         <div class="hero-buttons"><a class="button button-primary" href="#work">View projects <span aria-hidden="true">↗</span></a><a class="button button-outline" href="documents/Ethan-Bikhazi-Green-Resume.pdf" target="_blank" rel="noopener noreferrer">View résumé <span aria-hidden="true">↗</span></a></div>
         <div class="hero-status">B.S. Mechanical Engineering · Expected June 2027</div>
       </div>
       <div class="hero-visual hero-project-visual" aria-label="Photographs and engineering figures from selected portfolio projects">
-        <div class="hero-visual-label">PROJECT PHOTOS <span>REAL HARDWARE</span></div>
+        <div class="hero-visual-label">SELECTED PROJECTS</div>
         <div class="hero-work-grid">
-          <a class="hero-work-primary" href="project.html?id=frisbee-launcher" aria-label="View the frisbee launcher case study">
-            <img src="assets/media/frisbee-final-build.webp" alt="Completed flywheel-driven Frisbee launcher with its guide track and feed mechanism" fetchpriority="high" />
-            <span>01 / FLYWHEEL LAUNCHER <b>↗</b></span>
+          <a class="hero-work-primary" href="wearable-obstacle-alert.html" aria-label="Wired obstacle sensor and live distance grid">
+            <img src="assets/media/wearable/matrix-demo.jpg" alt="Wired obstacle sensor and live distance grid" fetchpriority="high">
+            <span>WEARABLE SENSOR <b>↗</b></span>
           </a>
           <div class="hero-work-stack">
-            <a href="project.html?id=rocket-project" aria-label="View the Gaucho Rocket Project launch video and case study">
-              <img src="assets/media/rocket-project-cover.webp" alt="Rocket on its launch rail during a Gaucho Rocket Project launch" />
-              <span>02 / ROCKET LAUNCH <b>↗</b></span>
+            <a href="headboard-alarm.html" aria-label="Headboard alarm robot CAD assembly">
+              <img src="assets/media/alarm/cad-01.webp" alt="Headboard alarm robot CAD assembly">
+              <span>ALARM ROBOT <b>↗</b></span>
             </a>
-            <a href="project.html?id=air-motor" aria-label="View the CNC-machined air motor project">
-              <img src="assets/media/air-motor-cover.webp" alt="Two actual photographs of the finished CNC-machined air motor" />
-              <span>03 / CNC MACHINING <b>↗</b></span>
+            <a href="project.html?id=frisbee-launcher" aria-label="Motorized Frisbee launcher">
+              <img src="assets/media/frisbee-final-build.webp" alt="Motorized Frisbee launcher">
+              <span>FLYWHEEL LAUNCHER <b>↗</b></span>
             </a>
           </div>
         </div>
-        <div class="hero-visual-bottom"><span>ACTUAL PROJECT WORK</span><span>EXPLORE ↗</span></div>
+        
       </div>
     </section>
 
     <section id="work" class="section shell work-section" aria-labelledby="work-heading">
       <div class="section-intro"><div><div class="eyebrow eyebrow-dark"><span class="eyebrow-line"></span> PROJECTS</div><h2 id="work-heading">Selected <em>projects.</em></h2></div><p>Videos, photographs, CAD models, and technical reports from my engineering work.</p></div>
-      <div class="filters" role="group" aria-label="Filter projects"><button class="filter active" data-filter="all" aria-pressed="true">All projects</button><button class="filter" data-filter="Mechanical" aria-pressed="false">Mechanical</button><button class="filter" data-filter="Systems" aria-pressed="false">Systems & controls</button><button class="filter" data-filter="Analysis" aria-pressed="false">Analysis</button><button class="filter" data-filter="Software" aria-pressed="false">Software</button></div>
+      <div class="filters" role="group" aria-label="Filter projects"><button class="filter active" data-filter="all" aria-pressed="true">All projects</button><button class="filter" data-filter="Robotics" aria-pressed="false">Robotics</button><button class="filter" data-filter="Mechanical" aria-pressed="false">Mechanical</button><button class="filter" data-filter="Systems" aria-pressed="false">Systems &amp; controls</button><button class="filter" data-filter="Analysis" aria-pressed="false">Analysis</button><button class="filter" data-filter="Software" aria-pressed="false">Software</button></div>
       <div class="project-grid" id="projects-grid" aria-live="polite"></div>
     </section>
 
-    <section id="about" class="section about-section" aria-labelledby="about-heading"><div class="shell about-grid"><div><div class="eyebrow"><span class="eyebrow-line"></span> BACKGROUND</div><h2 id="about-heading">About <em>me.</em></h2></div><div class="about-copy"><p>I'm studying Mechanical Engineering at UCSB, with project experience in mechanical design, electromechanical systems, controls, and manufacturing.</p><p>I have designed and built hardware for student projects and research labs, machined components on CNC equipment, and developed automation tools in a professional setting. I prefer roles where I can work directly with prototypes and testing.</p><div class="capabilities"><span>CAD & Mechanical Design</span><span>FEA & Analysis</span><span>Mechatronics</span><span>Python / MATLAB</span><span>Prototyping</span><span>Systems Integration</span></div></div></div></section>
+    <section id="about" class="section about-section" aria-labelledby="about-heading"><div class="shell about-grid"><div><div class="eyebrow"><span class="eyebrow-line"></span> BACKGROUND</div><h2 id="about-heading">About <em>me.</em></h2></div><div class="about-copy"><p>My path into physical AI comes from two directions. At Farm Credit East, I built AI tools around how people actually worked. At UCSB, I’ve programmed mobile robots to follow waypoints, tuned their controllers using sensor data, and designed mechanisms in SOLIDWORKS.</p><p>I like taking a question to the bench. On our stroke wearable, I used an ESP32 to compare wrist vibration with audio while teammates worked on obstacle detection. I’m looking for a small robotics team where I can move between a design discussion, a CAD model, and a prototype in the same day.</p><div class="capabilities"><span>CAD &amp; Mechanical Design</span><span>FEA &amp; Analysis</span><span>Mechatronics</span><span>Python / MATLAB</span><span>Prototyping</span><span>Systems Integration</span></div></div></div></section>
 
     <section id="experience" class="section shell experience-section" aria-labelledby="experience-heading"><div class="section-intro"><div><div class="eyebrow eyebrow-dark"><span class="eyebrow-line"></span> EXPERIENCE</div><h2 id="experience-heading">Experience.</h2></div><p>Research, student engineering teams, and professional software development.</p></div>
       <div class="experience-list">
-        <div class="experience-item"><div class="experience-dates">2026 — PRESENT</div><div><h3>Business Automation & AI Solutions Intern</h3><p>Farm Credit East <span>· New York, NY / Remote</span></p></div><p>Built AI agents and automations across Microsoft tools, delivering measurable improvements to operational workflows.</p></div>
+        <div class="experience-item"><div class="experience-dates">2026 — PRESENT</div><div><h3>Business Automation &amp; AI Solutions Intern</h3><p>Farm Credit East <span>· New York, NY / Remote</span></p></div><p>Built AI agents and automations across Microsoft tools, delivering measurable improvements to operational workflows.</p></div>
         <div class="experience-item"><div class="experience-dates">JAN — MAY 2026</div><div><h3>Undergraduate Research Assistant</h3><p>ATOM-IQ <span>· Santa Barbara, CA</span></p></div><p>Designed mechanical infrastructure for an autonomous structural-materials lab and coordinated hardware interfaces.</p></div>
         <div class="experience-item"><div class="experience-dates">2024 — 2025</div><div><h3>Aerospace Engineer</h3><p>Gaucho Rocket Project <span>· Santa Barbara, CA</span></p></div><p>Worked on PID/TVC modeling, aerodynamic hardware, and prototype fabrication.</p></div>
       </div>
     </section>
 
-    <section id="contact" class="contact-section"><div class="shell contact-flex"><div><div class="eyebrow"><span class="eyebrow-line"></span> CONTACT</div><h2>Get in <em>touch.</em></h2><p>I'm interested in full-time mechanical design, hardware integration, and product development roles beginning in summer 2027.</p><a class="contact-email" href="mailto:ethanbikhazi-green@ucsb.edu">ethanbikhazi-green@ucsb.edu <span aria-hidden="true">↗</span></a></div><div class="contact-aside"><span>FIND ME ONLINE</span><a href="https://www.linkedin.com/in/ethan-bikhazi-green/" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a><p><a href="documents/Ethan-Bikhazi-Green-Resume.pdf" class="resume-request" target="_blank" rel="noopener noreferrer">View / download résumé ↗</a><br/>San Diego, California · Open to Southern California roles.</p></div></div></section>
+    <section id="contact" class="contact-section"><div class="shell contact-flex"><div><div class="eyebrow"><span class="eyebrow-line"></span> CONTACT</div><h2>Get in <em>touch.</em></h2><p>Graduating in June 2027. I’m looking for a robotics, controls, or mechatronics role where I can bring AI experience to physical hardware. San Diego is my first choice.</p><a class="contact-email" href="mailto:ethanbikhazi-green@ucsb.edu">ethanbikhazi-green@ucsb.edu <span aria-hidden="true">↗</span></a></div><div class="contact-aside"><span>FIND ME ONLINE</span><a href="https://www.linkedin.com/in/ethan-bikhazi-green/" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a><p><a href="documents/Ethan-Bikhazi-Green-Resume.pdf" class="resume-request" target="_blank" rel="noopener noreferrer">View / download résumé ↗</a><br>San Diego, California · Open to Southern California roles.</p></div></div></section>
   </main>
   <footer><div class="shell footer-row"><span>© <span class="current-year">2026</span> ETHAN BIKHAZI-GREEN</span><span>MECHANICAL ENGINEERING · SAN DIEGO, CA</span><a href="#top" aria-label="Back to top">BACK TO TOP ↑</a></div></footer>
 </body>
