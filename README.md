@@ -13,7 +13,6 @@ A responsive, framework-free engineering portfolio with nine case studies, real 
 | Bed frame FEA | Original/optimized CAD, stress plots, downloadable report | Provided `Project 2 Report (1).pdf` |
 | Rocket controls and fins | Clearly labeled illustrative graphic | Needs approved project media |
 | Air motor | Clearly labeled illustrative graphic | Needs machining photos |
-| Automatic dog feeder | Clearly labeled illustrative graphic | Needs actual prototype media |
 | Enterprise AI / workflows | Clearly labeled illustrative graphic | Avoid public company-sensitive screenshots |
 
 The three PDFs inside `documents/` are compressed copies of your original reports. Original reports remain unchanged outside the website. The Frisbee `.MOV` has been converted to H.264 MP4 for broad browser playback; the robot MP4 was kept as submitted.

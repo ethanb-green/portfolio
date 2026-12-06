@@ -635,66 +635,8 @@ window.PORTFOLIO_PROJECTS = [
     "number": "09"
   },
   {
-    "id": "dog-feeder",
-    "number": "10",
-    "title": "Automatic Dog Feeder",
-    "descriptor": "Mechatronics · Embedded controls",
-    "year": "2024",
-    "categories": [
-      "Systems",
-      "Mechanical"
-    ],
-    "featured": false,
-    "image": "assets/feeder.svg",
-    "role": "Digital Design Course Project",
-    "timeline": "June 2024",
-    "summary": "Designed and prototyped an automated feeder using SolidWorks, 3D printing, Arduino-based controls, and custom circuitry.",
-    "metrics": [
-      [
-        "CAD",
-        "Mechanical layout"
-      ],
-      [
-        "3D",
-        "Printed prototype"
-      ],
-      [
-        "Arduino",
-        "Embedded control"
-      ]
-    ],
-    "challenge": "Create a small electromechanical product capable of automated dispensing.",
-    "process": [
-      [
-        "Design",
-        "Modeled mechanical components and their assembly in SolidWorks."
-      ],
-      [
-        "Build",
-        "Fabricated parts using 3D printing and assembled the prototype."
-      ],
-      [
-        "Control",
-        "Developed Arduino logic and custom circuitry for automatic dispensing."
-      ]
-    ],
-    "result": "Produced a functional course prototype combining mechanical hardware and embedded electronics.",
-    "contribution": "Designed the physical product and helped implement the electronic control system.",
-    "tools": [
-      "SolidWorks",
-      "3D printing",
-      "Arduino",
-      "Circuit prototyping"
-    ],
-    "nextSteps": "Add feeder photos, CAD screenshots, a block diagram, and a short demo video.",
-    "imageAlt": "Illustrative graphic representing the project; a verified project photograph has not yet been supplied.",
-    "imageLabel": "ILLUSTRATIVE GRAPHIC",
-    "gallery": [],
-    "documents": []
-  },
-  {
     "id": "business-automation",
-    "number": "11",
+    "number": "10",
     "title": "Enterprise AI & Workflow Automation",
     "descriptor": "Systems integration · Software automation",
     "year": "2026",
@@ -704,46 +646,50 @@ window.PORTFOLIO_PROJECTS = [
     ],
     "featured": false,
     "image": "assets/automation.svg",
-    "role": "Business Automation & AI Solutions Developer · Farm Credit East",
-    "timeline": "June 2026 – Present",
-    "summary": "Built and deployed AI-enabled workflows and employee-facing information systems using Microsoft Power Platform, Copilot Studio, Azure, and SharePoint.",
+    "role": "Business Automation & AI Solutions Intern · Farm Credit East",
+    "timeline": "June – October 2026",
+    "summary": "I built 20+ AI agents and 10+ automated workflows at Farm Credit East. My largest rollout was an HR assistant that helped 500+ employees find answers across 40,000+ documents.",
     "metrics": [
       [
-        "3,300+",
-        "Annual hours of capacity"
+        "500+",
+        "Employees using the HR assistant"
       ],
       [
-        "20+",
-        "Users of deployed tools"
+        "25%",
+        "Reduction in HR response time"
       ],
       [
-        "40K+",
-        "Documents in HR-agent design"
+        "3,300+ hr",
+        "Estimated annual capacity across the tools"
       ]
     ],
-    "challenge": "Reduce repetitive work and make large volumes of institutional information easier to access through dependable internal systems.",
+    "challenge": "An employee could ask HR a short question that took much longer to answer. Someone still had to find the relevant material in SharePoint and interpret it. Other departments had smaller, frequent tasks that also consumed time. I worked with staff to identify which steps an agent could handle and which decisions needed a person.",
     "process": [
       [
-        "Map workflows",
-        "Identified repeatable information-handling tasks and opportunities for automation."
+        "Build around the question employees actually ask",
+        "For the HR assistant, I integrated more than 40,000 documents using SharePoint, Copilot Studio, and Azure. Employees could ask a question in their own words. With more than 500 employees using the assistant, HR response time dropped by 25%."
       ],
       [
-        "Integrate systems",
-        "Built AI agents and workflows across Microsoft Power Platform, Copilot Studio, Azure, and SharePoint."
+        "Find the smaller tasks worth automating",
+        "I used Power Automate for recurring workflow steps and Copilot Studio where employees needed to ask questions. On one call-support tool, saving five to ten minutes per call mattered more to the team than the number of features I added. Other tools supported groups of roughly twenty users."
       ],
       [
-        "Validate",
-        "Tested failure cases and response guardrails for an HR agent designed to support a broad employee population."
+        "Investigate where answers break down",
+        "I reviewed employee feedback alongside agent data, tested the questions that produced inconsistent answers, and checked the responses again after making changes. This gave me specific failure cases to test as the tools evolved."
+      ],
+      [
+        "Hand the systems over",
+        "I documented the agents and flows for the people maintaining them after my internship. The handover covered how the pieces fit together and what I had learned from testing them with staff."
       ]
     ],
-    "result": "Deployed automation estimated to generate 3,300+ employee-hours of annual operational capacity. Other tools reached 20+ employees and reduced information lookup times.",
-    "contribution": "Designed, implemented, and deployed workflows and internal AI systems. The HR-agent work involved integrating 40,000+ documents in the system design.",
+    "result": "Across the internship, I built more than 20 agents and 10 workflows. The estimated annual capacity across that work was 3,300+ employee-hours. The HR assistant’s 25% reduction in response time was a separate measure for that deployment.",
+    "contribution": "I worked directly with staff across departments, translated their day-to-day tasks into requirements, built the agents and flows, and used feedback from deployed tools to prioritize fixes.",
     "tools": [
-      "Power Platform",
-      "Copilot Studio",
-      "Azure",
+      "Microsoft Copilot Studio",
+      "Power Automate",
       "SharePoint",
-      "Automation"
+      "Azure",
+      "Microsoft Power Platform"
     ],
     "nextSteps": "Before posting screenshots or architecture details, verify that all material is approved for public sharing by your employer.",
     "imageAlt": "Illustrative graphic representing the project; a verified project photograph has not yet been supplied.",
