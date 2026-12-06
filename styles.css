@@ -161,3 +161,8 @@
 .study-table table:has(th:nth-child(6)) {min-width:840px}
 .study .document-link {justify-content:space-between}
 .hero-work-grid a[href="headboard-alarm.html"] img,.project-card img[src$="cad-01.webp"] {object-fit:contain;background:#fff}
+
+.hero-work-grid a[href="headboard-alarm.html"] img,
+.hero-work-grid a[href="wearable-obstacle-alert.html"] img,
+.project-card img[src$="/figure-19.webp"] { object-fit: contain !important; background: #faf5eb; }
+.hero-work-grid a[href="headboard-alarm.html"] img { background: white; }

@@ -1,26 +1,6 @@
 /* Portfolio projects — ordered by visual and engineering evidence. */
 window.PORTFOLIO_PROJECTS = [
   {
-    "id": "wearable-obstacle-alert",
-    "page": "wearable-obstacle-alert.html",
-    "title": "Wearable Obstacle Alert for Stroke Survivors",
-    "summary": "Our five-person mechanical engineering team designed a one-handed waist clip to sense obstacles on a stroke survivor’s neglected side and cue them to look with a brief wrist vibration.",
-    "image": "assets/media/wearable/matrix-demo.jpg",
-    "imageAlt": "Wired sensor and live distance grid during a bench test",
-    "descriptor": "Assistive technology · Embedded sensing",
-    "imageLabel": "PROTOTYPE TEST",
-    "year": "2026",
-    "categories": [
-      "Mechanical",
-      "Systems",
-      "Robotics"
-    ],
-    "video": {
-      "src": "assets/media/wearable/matrix-demo.mp4"
-    },
-    "number": "01"
-  },
-  {
     "id": "headboard-alarm",
     "page": "headboard-alarm.html",
     "title": "Headboard Alarm Robot",
@@ -37,6 +17,26 @@ window.PORTFOLIO_PROJECTS = [
     ],
     "video": {
       "src": "assets/media/alarm/motion-01.mp4"
+    },
+    "number": "01"
+  },
+  {
+    "id": "wearable-obstacle-alert",
+    "page": "wearable-obstacle-alert.html",
+    "title": "Wearable Obstacle Alert for Stroke Survivors",
+    "summary": "Our five-person mechanical engineering team designed a one-handed waist clip to sense obstacles on a stroke survivor’s neglected side and cue them to look with a brief wrist vibration.",
+    "image": "assets/media/wearable/figure-19.webp",
+    "imageAlt": "Full wearable concept showing the waist sensor detecting an obstacle and the wristband giving a cue",
+    "descriptor": "Assistive technology · Embedded sensing",
+    "imageLabel": "WEARABLE CONCEPT",
+    "year": "2026",
+    "categories": [
+      "Mechanical",
+      "Systems",
+      "Robotics"
+    ],
+    "video": {
+      "src": "assets/media/wearable/matrix-demo.mp4"
     },
     "number": "02"
   },
