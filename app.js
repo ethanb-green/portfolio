@@ -9,7 +9,7 @@
   const renderCard = (p, featured) => `
     <a class="project-card ${featured ? 'project-card-featured' : ''}" href="${projectURL(p)}" aria-label="Read case study: ${escapeHTML(p.title)}">
       <div class="project-media ${p.imageLabel==='ILLUSTRATIVE GRAPHIC'?'project-media-illustration':''}">
-        ${imageMarkup(p)}
+        ${p.coverVideo ? `<video class="project-cover-video" muted playsinline preload="none" poster="${escapeHTML(p.image)}" aria-label="${escapeHTML(p.imageAlt)}"><source src="${escapeHTML(p.video.src)}" type="video/mp4"></video>` : imageMarkup(p)}
         <span class="media-label">${escapeHTML(p.imageLabel || 'PROJECT IMAGE')}</span>
         ${p.video ? '<span class="media-video-chip" aria-hidden="true">▶ VIDEO</span>' : ''}
         <span class="media-arrow" aria-hidden="true">↗</span>
@@ -23,6 +23,20 @@
     grid.innerHTML = ordered.map((p,i) => renderCard(p, filter === 'all' && i < 2)).join('') || '<p class="empty-results">No projects in this category yet.</p>';
   };
   if (grid) {
+    const previewCover = event => {
+      const card = event.target.closest('.project-card');
+      const video = card?.querySelector('.project-cover-video');
+      if (!video || card.contains(event.relatedTarget)) return;
+      if (event.type === 'focusout' || event.type === 'pointerout') {
+        video.pause();
+      } else if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        video.play().catch(() => {});
+      }
+    };
+    for (const event of ['pointerover', 'pointerout', 'focusin', 'focusout']) {
+      grid.addEventListener(event, previewCover);
+    }
+
     renderGrid('all');
     document.querySelectorAll('.filter').forEach(button => button.addEventListener('click', () => {
       document.querySelectorAll('.filter').forEach(b => { b.classList.remove('active'); b.setAttribute('aria-pressed','false'); });

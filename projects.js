@@ -238,8 +238,29 @@ window.PORTFOLIO_PROJECTS = [
     "sourceNote": "Launch video supplied by the user, showing an Altaris rocket with Gaucho Rocket Project branding. This is team footage, not direct evidence of an individual engineering contribution or validation of simulation targets."
   },
   {
+    "id": "autonomous-robot",
+    "page": "autonomous-robot.html",
+    "title": "Autonomous Robot Navigation",
+    "descriptor": "Mobile robotics · Navigation & controls",
+    "summary": "We programmed a differential-drive XRP robot to follow a waypoint route, estimate its pose from wheel encoders and an overhead camera, and replan around obstacles using ultrasound and A*.",
+    "image": "assets/media/autonomous/cover.jpg",
+    "imageAlt": "XRP robot on the physical test course",
+    "imageLabel": "PHYSICAL RUN",
+    "year": "2026",
+    "categories": [
+      "Robotics",
+      "Systems",
+      "Software"
+    ],
+    "video": {
+      "src": "assets/media/autonomous/run.mp4"
+    },
+    "coverVideo": true,
+    "number": "05"
+  },
+  {
     "id": "air-motor",
-    "number": "05",
+    "number": "06",
     "title": "Precision-Machined Air Motor",
     "descriptor": "Manufacturing · Machining · Assembly",
     "year": "2025",
@@ -317,7 +338,7 @@ window.PORTFOLIO_PROJECTS = [
   },
   {
     "id": "atom-iq",
-    "number": "06",
+    "number": "07",
     "title": "ATOM-IQ Modular Lab Infrastructure",
     "descriptor": "Structural CAD · Research infrastructure",
     "year": "2026",
@@ -465,7 +486,7 @@ window.PORTFOLIO_PROJECTS = [
     ],
     "sourceNote": "Results are from SolidWorks simulations and are conditional on the modeled load, restraints, and material—not physical failure tests.",
     "nextSteps": "Add a hand-calculated bending-stress sanity check and clarify nominal applied load in a visual.",
-    "number": "07"
+    "number": "08"
   },
   {
     "id": "jumper-robot",
@@ -546,7 +567,7 @@ window.PORTFOLIO_PROJECTS = [
     "documents": [],
     "sourceNote": "The demonstration video is provided; the reported 17-inch result and breakable-stick trigger are from the earlier project description.",
     "nextSteps": "Add a release-mechanism CAD view, energy calculation, or close-up photo if available.",
-    "number": "08"
+    "number": "09"
   },
   {
     "id": "bed-frame-fea",
@@ -632,11 +653,11 @@ window.PORTFOLIO_PROJECTS = [
     ],
     "sourceNote": "The report uses a quarter-model and a 300 lb full-frame design load. The 25% reduction and stress figures come from Fusion 360 simulation.",
     "nextSteps": "Add a succinct material-mass comparison table and an analytical check for a critical beam.",
-    "number": "09"
+    "number": "10"
   },
   {
     "id": "business-automation",
-    "number": "10",
+    "number": "11",
     "title": "Enterprise AI & Workflow Automation",
     "descriptor": "Systems integration · Software automation",
     "year": "2026",
